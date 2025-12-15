@@ -1,6 +1,6 @@
 import java.util.Random;
 
-public class Snake_Ladder {
+public class Snake_Ladder_For_One_Player {
     public static void main(String[] args) {
         final int WINNING_POSITION = 100;
         int position = 0;
